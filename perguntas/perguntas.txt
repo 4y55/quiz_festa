@@ -1,0 +1,406 @@
+// Fonte do banco. Depois de editar, rode: python montar.py
+// Formato: pergunta | CERTA | errada | errada | errada | comentário (opcional, aparece depois do acerto)
+
+# Cultura Pop
+Na novela Vale Tudo, de 1988, o Brasil inteiro perguntava: quem matou...? | Odete Roitman | Viúva Porcina | Laurinha Figueroa | Perpétua
+A vilã Carminha infernizou a vida da Nina em qual novela? | Avenida Brasil | Senhora do Destino | O Clone | A Favorita
+Em Friends, como se chama a cafeteria onde a turma se encontra? | Central Perk | Café Nervosa | MacLaren's | Monk's Café
+A máscara usada em La Casa de Papel é inspirada em qual artista? | Salvador Dalí | Pablo Picasso | Van Gogh | Frida Kahlo
+Em Stranger Things, como se chama a versão sombria da cidade de Hawkins? | Mundo Invertido | Terra do Nunca | Lado Negro | Zona Fantasma
+O meme da mulher confusa fazendo contas mostra Nazaré, vilã de qual novela? | Senhora do Destino | Celebridade | Laços de Família | Belíssima
+Em Round 6, a boneca gigante comanda qual brincadeira? | Batatinha frita 1, 2, 3 | Esconde-esconde | Cabo de guerra | Pega-pega
+Antes de virar criminoso em Breaking Bad, Walter White era professor de quê? | Química | Física | Biologia | Matemática
+Qual palavra o Sheldon, de The Big Bang Theory, solta depois de uma pegadinha? | Bazinga | Eureka | Abracadabra | Shazam
+Em Game of Thrones, "O inverno está chegando" é o lema de qual família? | Stark | Lannister | Targaryen | Baratheon
+Quem apresentou mais edições do Big Brother Brasil? | Pedro Bial | Tiago Leifert | Tadeu Schmidt | Marisa Orth
+Quem venceu o BBB 21? | Juliette | Gil do Vigor | Camilla de Lucas | Fiuk
+"Não é brinquedo, não!" era o bordão da Dona Jura em qual novela? | O Clone | Caminho das Índias | América | Salve Jorge
+Em Minecraft, qual monstro verde chega de mansinho e explode? | Creeper | Enderman | Esqueleto | Aranha
+Qual é a profissão mais conhecida do Mario, dos videogames? | Encanador | Eletricista | Cozinheiro | Bombeiro
+Em A Grande Família, o Agostinho Carrara trabalha com quê? | Táxi | Pastelaria | Barbearia | Açougue
+Quem perguntava "Você está certo disso?" no Show do Milhão? | Silvio Santos | Faustão | Gugu Liberato | Raul Gil
+Na Família Addams, como se chama a mão que anda sozinha? | Mãozinha | Tropeço | Feioso | Chico
+O nome do programa Big Brother veio de qual livro? | 1984 | Admirável Mundo Novo | O Grande Gatsby | A Revolução dos Bichos | No livro de George Orwell, o Grande Irmão vigia todo mundo.
+Antes dos videogames, a Nintendo fabricava o quê? | Cartas de baralho | Bicicletas | Rádios | Guarda-chuvas | Ela começou em 1889, com cartas japonesas.
+O Coringa é o maior inimigo de qual super-herói? | Batman | Superman | Homem-Aranha | Flash
+Quem criou o detetive Sherlock Holmes? | Arthur Conan Doyle | Agatha Christie | Edgar Allan Poe | Júlio Verne | Muita gente acha que o detetive existiu de verdade.
+No Pac-Man clássico, quantos fantasmas perseguem o jogador? | 4 | 3 | 5 | 6 | Blinky, Pinky, Inky e Clyde.
+Onde foi gravado o primeiro vídeo do YouTube? | Em um zoológico | Em uma praia | Em um show | Em uma cozinha | Chama-se "Me at the zoo" e é de 2005.
+Em Friends, qual é a profissão do Ross? | Paleontólogo | Ator | Chef de cozinha | Advogado | O ator é o Joey, e a chef é a Monica.
+Em Breaking Bad, qual apelido Walter White usa no mundo do crime? | Heisenberg | Scarface | Einstein | Professor
+Em qual cidade fictícia se passa a novela Roque Santeiro? | Asa Branca | Sucupira | Greenville | Tubiacanga | Sucupira é a cidade de O Bem-Amado.
+Nos jogos The Legend of Zelda, como se chama o herói? | Link | Zelda | Ganon | Ryu | Muita gente se confunde: Zelda é a princesa.
+Na série The Office, o que a empresa Dunder Mifflin vende? | Papel | Computadores | Móveis | Seguros
+Quem venceu a primeira edição do Big Brother Brasil? | Kleber Bambam | Rodrigo Cowboy | Dhomini | Jean Wyllys | Foi em 2002, abraçado à boneca Maria Eugênia.
+
+# Filmes
+Em Harry Potter, a qual casa de Hogwarts o Harry pertence? | Grifinória | Sonserina | Corvinal | Lufa-Lufa
+No filme Titanic, qual é o nome do personagem de Leonardo DiCaprio? | Jack | Tom | Peter | William
+Em O Auto da Compadecida, quem vive dizendo "Não sei, só sei que foi assim"? | Chicó | João Grilo | Severino | Vicentão
+Qual é o nome verdadeiro do Homem de Ferro? | Tony Stark | Bruce Wayne | Steve Rogers | Peter Parker
+Wakanda é o país de qual super-herói? | Pantera Negra | Thor | Doutor Estranho | Aquaman
+Em Matrix, qual é a cor da pílula que Neo escolhe tomar? | Vermelha | Azul | Verde | Amarela
+Qual filme brasileiro ganhou o Oscar de Melhor Filme Internacional em 2025? | Ainda Estou Aqui | Central do Brasil | Cidade de Deus | O Quatrilho
+Em De Volta para o Futuro, qual carro vira máquina do tempo? | DeLorean | Mustang | Fusca | Cadillac
+A frase "Que a Força esteja com você" é de qual saga? | Star Wars | Star Trek | Matrix | Avatar
+Em Tropa de Elite, qual é o nome do capitão vivido por Wagner Moura? | Nascimento | Fábio | Matias | Neto
+Quem dirigiu Tubarão, E.T. e Jurassic Park? | Steven Spielberg | George Lucas | James Cameron | Martin Scorsese
+Em Esqueceram de Mim, como se chama o menino esquecido em casa? | Kevin | Buzz | Marv | Harry
+Em Forrest Gump, a mãe dele comparava a vida a quê? | Uma caixa de chocolates | Uma viagem de ônibus | Um pote de sorvete | Uma partida de pingue-pongue
+Em Cidade de Deus, o Buscapé sonha em trabalhar com quê? | Fotografia | Futebol | Música | Culinária
+Em O Poderoso Chefão, qual é o sobrenome da família mafiosa? | Corleone | Soprano | Montana | Capone
+Quem interpreta Jack Sparrow em Piratas do Caribe? | Johnny Depp | Orlando Bloom | Brad Pitt | Tom Cruise
+Em O Senhor dos Anéis, quem recebe a missão de levar o Um Anel até Mordor? | Frodo | Legolas | Aragorn | Gimli
+Em Náufrago, qual é o nome da bola que vira amiga do Tom Hanks? | Wilson | Spalding | Nelson | Jackson
+Em O Império Contra-Ataca, o que Darth Vader revela ao Luke? | Que é o pai dele | Que é o irmão dele | Que é um robô | Que vai se aposentar | A fala é "No, I am your father", sem o "Luke" que todo mundo lembra.
+Em Toy Story, como se chama o menino que é dono do Woody? | Andy | Sid | Buzz | Kevin | O Sid é o vizinho que destrói brinquedos.
+Quanto pesa, mais ou menos, a estatueta do Oscar? | Quase 4 quilos | Meio quilo | 1 quilo | 10 quilos | São cerca de 3,8 kg.
+Em Psicose, o que fez o papel de sangue na cena do chuveiro? | Calda de chocolate | Ketchup | Suco de beterraba | Tinta vermelha | O filme é em preto e branco, então ninguém percebeu.
+Central do Brasil perdeu o Oscar de filme estrangeiro para qual filme? | A Vida É Bela | Cinema Paradiso | O Labirinto do Fauno | Tudo sobre Minha Mãe | Foi na cerimônia de 1999.
+Em Jurassic Park, os dinossauros aparecem por quanto tempo, mais ou menos? | 15 minutos | 45 minutos | 1 hora | 1 hora e meia | E o filme tem mais de duas horas.
+Qual episódio de Star Wars chegou primeiro aos cinemas? | Episódio IV | Episódio I | Episódio III | Episódio VI | Foi em 1977. O Episódio I só saiu em 1999.
+Qual destes filmes ganhou 11 Oscars? | Titanic | Avatar | Gladiador | Forrest Gump
+Quem dirigiu Cidade de Deus? | Fernando Meirelles | Walter Salles | José Padilha | Glauber Rocha | A codireção é de Kátia Lund.
+Qual filme sul-coreano ganhou o Oscar de Melhor Filme em 2020? | Parasita | Oldboy | Invasão Zumbi | O Hospedeiro | Foi o primeiro filme em língua não inglesa a levar o prêmio principal.
+Quem interpreta Hannibal Lecter em O Silêncio dos Inocentes? | Anthony Hopkins | Jack Nicholson | Al Pacino | Robert De Niro
+Qual foi o primeiro longa de animação da Disney? | Branca de Neve | Pinóquio | Cinderela | Bambi | Estreou em 1937.
+
+# Música
+De qual banda Ivete Sangalo era vocalista antes da carreira solo? | Banda Eva | Chiclete com Banana | Asa de Águia | Babado Novo
+Quem ficou conhecido como o Rei do Baião? | Luiz Gonzaga | Dominguinhos | Jackson do Pandeiro | Sivuca
+Quem era o vocalista da banda Queen? | Freddie Mercury | Mick Jagger | David Bowie | Elton John
+Qual dupla transformou "Evidências" em hino nacional do karaokê? | Chitãozinho & Xororó | Zezé Di Camargo & Luciano | Leandro & Leonardo | Bruno & Marrone
+"Tempo Perdido" é um sucesso de qual banda? | Legião Urbana | Capital Inicial | Os Paralamas do Sucesso | Titãs
+Quantas cordas tem um violão tradicional? | 6 | 4 | 5 | 8
+De qual cidade inglesa saíram os Beatles? | Liverpool | Londres | Manchester | Birmingham
+Quem ficou conhecido como o Rei do Pop? | Michael Jackson | Elvis Presley | Prince | Stevie Wonder
+Quem compôs "Aquarela do Brasil"? | Ary Barroso | Tom Jobim | Noel Rosa | Cartola
+"Garota de Ipanema" foi composta por qual dupla? | Tom Jobim e Vinicius de Moraes | Caetano Veloso e Gilberto Gil | Roberto Carlos e Erasmo Carlos | Toquinho e Chico Buarque
+Quem canta "Rolling in the Deep"? | Adele | Beyoncé | Amy Winehouse | Rihanna
+Em "Pelados em Santos", dos Mamonas Assassinas, qual é o carro da música? | Brasília amarela | Fusca azul | Kombi branca | Opala preto
+Qual destes ritmos nasceu na Jamaica? | Reggae | Salsa | Tango | Rumba
+"Tu vens, tu vens, eu já escuto os teus sinais." Quem compôs essa música? | Alceu Valença | Zé Ramalho | Geraldo Azevedo | Fagner
+Qual destes instrumentos é de sopro? | Saxofone | Violino | Pandeiro | Violoncelo
+Qual cantora ficou conhecida como a Rainha da Sofrência? | Marília Mendonça | Paula Fernandes | Simone Mendes | Naiara Azevedo
+Quem estourou no Brasil com "Show das Poderosas"? | Anitta | Ludmilla | Luísa Sonza | IZA
+"Whisky a Go Go" ficou famosa com qual banda? | Roupa Nova | RPM | Kid Abelha | Blitz
+Qual destes compositores continuou criando mesmo depois de ficar surdo? | Beethoven | Mozart | Bach | Chopin | A Nona Sinfonia é dessa fase.
+Em qual país nasceu Carmen Miranda? | Portugal | Brasil | Espanha | Argentina | Ela veio para o Brasil ainda bebê.
+Raul Seixas nasceu em qual estado? | Bahia | Rio de Janeiro | Pernambuco | Minas Gerais | Ele era de Salvador.
+Quantas teclas tem um piano tradicional? | 88 | 100 | 76 | 64
+A melodia de "Parabéns a Você" veio de qual país? | Estados Unidos | Inglaterra | França | Portugal | Era uma canção de escola, "Good Morning to All".
+Como se chamava a mansão de Elvis Presley? | Graceland | Neverland | Casa Branca | Disneylândia | Fica em Memphis e hoje é museu. Neverland era de Michael Jackson.
+"Asa Branca" fala da tristeza causada por quê? | Pela seca | Por uma enchente | Por uma guerra | Por uma traição | A seca faz o sertanejo ir embora da sua terra.
+Quem compôs "As Quatro Estações", clássico do violino? | Vivaldi | Mozart | Bach | Beethoven
+Quem compôs e gravou a música "Construção", de 1971? | Chico Buarque | Caetano Veloso | Gilberto Gil | Milton Nascimento
+Qual banda gravou o disco The Dark Side of the Moon? | Pink Floyd | Led Zeppelin | Rolling Stones | Deep Purple
+A banda Secos & Molhados revelou qual cantor? | Ney Matogrosso | Cazuza | Belchior | Tim Maia
+Quantas sinfonias Beethoven completou? | 9 | 5 | 7 | 12
+
+# Ciências
+Qual é o maior órgão do corpo humano? | Pele | Fígado | Intestino | Pulmão
+Qual é conhecido como o planeta vermelho? | Marte | Vênus | Júpiter | Saturno
+Qual gás as plantas absorvem para fazer a fotossíntese? | Gás carbônico | Oxigênio | Nitrogênio | Hélio
+Quantos ossos tem, em média, um adulto? | 206 | 156 | 256 | 306
+Qual é o animal terrestre mais rápido do mundo? | Guepardo | Leão | Cavalo | Avestruz
+Au é o símbolo químico de qual metal? | Ouro | Prata | Alumínio | Cobre
+Qual vitamina o corpo produz com a ajuda do sol? | Vitamina D | Vitamina C | Vitamina A | Vitamina K
+Quantos corações tem um polvo? | 3 | 1 | 2 | 8
+Qual é o maior animal do planeta? | Baleia-azul | Elefante-africano | Tubarão-baleia | Girafa
+Em transfusão de hemácias, qual tipo de sangue é o doador universal? | O negativo | AB positivo | A positivo | B negativo
+O que Alexander Fleming descobriu a partir de um mofo? | Penicilina | Vacina contra a raiva | Raio X | Insulina
+Qual é o maior planeta do Sistema Solar? | Júpiter | Saturno | Netuno | Terra
+Quem criou a Teoria da Relatividade? | Albert Einstein | Isaac Newton | Galileu Galilei | Charles Darwin
+Quanto tempo a luz do Sol leva para chegar à Terra? | Cerca de 8 minutos | Cerca de 8 segundos | Cerca de 8 horas | Cerca de 1 dia
+Qual é o único mamífero capaz de voar de verdade? | Morcego | Esquilo-voador | Gambá | Ornitorrinco
+Qual órgão produz a insulina? | Pâncreas | Fígado | Rim | Baço
+Onde fica o menor osso do corpo humano? | No ouvido | No nariz | No dedo do pé | Na mão
+Como se chama a passagem do gelo para a água líquida? | Fusão | Ebulição | Condensação | Sublimação
+Quanto do cérebro uma pessoa saudável usa? | Praticamente todo | Só 10% | Só 25% | A metade | A história dos 10% é mito.
+Qual fruta é famosa por ser levemente radioativa? | Banana | Morango | Uva | Maçã | É por causa do potássio, e sem risco nenhum.
+Por que a gente vê o raio antes de ouvir o trovão? | A luz é mais rápida que o som | O trovão acontece bem depois | O ouvido é lento | As nuvens seguram o som
+Bem guardado, qual destes alimentos pode durar anos sem estragar? | Mel | Leite fresco | Pão | Iogurte | Ele tem pouca água, e os micróbios não crescem.
+Quem foi o primeiro ser humano a ir ao espaço? | Yuri Gagarin | Neil Armstrong | Buzz Aldrin | Marcos Pontes | Foi em 1961. Armstrong foi o primeiro a pisar na Lua.
+O que o camelo guarda na corcova? | Gordura | Água | Ar | Comida mastigada | A gordura serve de reserva de energia.
+Qual é o planeta mais quente do Sistema Solar? | Vênus | Mercúrio | Marte | Júpiter | Mercúrio está mais perto do Sol, mas Vênus tem um efeito estufa fortíssimo.
+Qual é o elemento químico mais abundante do universo? | Hidrogênio | Oxigênio | Carbono | Hélio
+Qual é o símbolo químico do sódio? | Na | So | S | Sd | Vem do latim "natrium".
+Qual parte da célula é conhecida como usina de energia? | Mitocôndria | Núcleo | Ribossomo | Membrana
+Qual unidade mede a resistência elétrica? | Ohm | Volt | Ampere | Watt
+Qual destes planetas gira mais rápido em torno de si mesmo? | Júpiter | Terra | Marte | Vênus | O dia por lá dura cerca de 10 horas.
+
+# Política sem Treta
+Quantos senadores cada estado brasileiro tem? | 3 | 1 | 2 | 8
+De quantos anos é o mandato de um senador no Brasil? | 8 anos | 4 anos | 6 anos | 10 anos
+Quem foi o primeiro presidente do Brasil? | Deodoro da Fonseca | Floriano Peixoto | Getúlio Vargas | Prudente de Morais
+Qual presidente inaugurou Brasília? | Juscelino Kubitschek | Getúlio Vargas | Jânio Quadros | João Goulart
+Qual é a idade mínima para ser presidente do Brasil? | 35 anos | 30 anos | 40 anos | 21 anos
+Quem foi o arquiteto dos principais palácios de Brasília? | Oscar Niemeyer | Burle Marx | Lina Bo Bardi | Santos Dumont
+Qual é a lei máxima do Brasil? | Constituição Federal | Código Civil | Código Penal | CLT
+Em que ano foi promulgada a Constituição atual do Brasil? | 1988 | 1964 | 1979 | 1994
+Qual cidade era a capital do Brasil logo antes de Brasília? | Rio de Janeiro | Salvador | São Paulo | Recife
+Quem é o primeiro na fila para substituir o presidente do Brasil? | Vice-presidente | Presidente da Câmara | Presidente do Senado | Ministro da Justiça
+Quem vota as leis na Câmara Municipal? | Vereadores | Deputados estaduais | Senadores | Secretários
+Quantas vagas de ministro tem o Supremo Tribunal Federal? | 11 | 9 | 13 | 15
+Qual é a residência oficial do presidente do Brasil? | Palácio da Alvorada | Palácio do Planalto | Palácio Itamaraty | Palácio do Catete
+A partir de que idade o brasileiro já pode votar, se quiser? | 16 anos | 14 anos | 17 anos | 18 anos
+Em qual cidade fica a sede principal da ONU? | Nova York | Genebra | Paris | Washington
+Quem foi o primeiro presidente dos Estados Unidos? | George Washington | Abraham Lincoln | Thomas Jefferson | Benjamin Franklin
+"Saio da vida para entrar na história" é da carta de qual presidente? | Getúlio Vargas | Jânio Quadros | Juscelino Kubitschek | Tancredo Neves
+Nelson Mandela foi presidente de qual país? | África do Sul | Angola | Nigéria | Quênia
+Em 1959, qual animal recebeu cerca de 100 mil votos para vereador em São Paulo? | Um rinoceronte | Um macaco | Um bode | Um elefante | Foi o Cacareco, como voto de protesto.
+Em que ano as brasileiras conquistaram o direito de votar em todo o país? | 1932 | 1889 | 1950 | 1988
+Com quantos anos Dom Pedro II foi declarado maior de idade para governar? | 14 | 16 | 18 | 21 | Foi o Golpe da Maioridade, em 1840.
+Para quem vai o voto em branco? | Para ninguém | Para o mais votado | Para o maior partido | Para o segundo colocado
+Em 1961, o Brasil passou a ter primeiro-ministro. Qual era o sistema de governo? | Parlamentarismo | Presidencialismo | Monarquia absoluta | Feudalismo | Durou até 1963.
+Quem chefia o governo do Reino Unido? | O primeiro-ministro | O rei | O presidente | O príncipe de Gales | O rei é o chefe de Estado, mas não governa.
+Qual dos poderes tem como função principal criar as leis? | Legislativo | Executivo | Judiciário | Moderador | O Poder Moderador só existiu no tempo do Império.
+Quantos senadores o Brasil tem ao todo? | 81 | 54 | 78 | 100 | São 3 para cada estado e 3 para o Distrito Federal.
+Qual presidente do Brasil renunciou em 1961, com menos de 7 meses de governo? | Jânio Quadros | João Goulart | Café Filho | Eurico Gaspar Dutra | Ele falou em "forças terríveis".
+Quem assumiu a presidência em 1985, porque Tancredo Neves adoeceu? | José Sarney | Itamar Franco | Ulysses Guimarães | Fernando Collor
+Margaret Thatcher governou qual país? | Reino Unido | Estados Unidos | Austrália | Canadá | Ficou conhecida como a Dama de Ferro.
+Quantos países são membros permanentes do Conselho de Segurança da ONU? | 5 | 7 | 10 | 15 | Estados Unidos, Rússia, China, França e Reino Unido.
+
+# Esportes
+Quem marcou os dois gols do Brasil na final da Copa de 2002? | Ronaldo | Rivaldo | Ronaldinho Gaúcho | Cafu
+Quantos jogadores de cada time ficam em quadra no vôlei? | 6 | 5 | 7 | 11
+Qual cidade sediou as Olimpíadas de 2024? | Paris | Tóquio | Londres | Los Angeles
+Qual nadador ganhou mais medalhas de ouro em Olimpíadas? | Michael Phelps | Cesar Cielo | Ian Thorpe | Mark Spitz
+Quantas vezes Ayrton Senna foi campeão mundial de Fórmula 1? | 3 | 2 | 4 | 5
+Qual torneio de tênis Guga venceu três vezes? | Roland Garros | Wimbledon | US Open | Australian Open
+Usain Bolt nasceu em qual país? | Jamaica | Estados Unidos | Cuba | Bahamas
+Uma maratona tem pouco mais de quantos quilômetros? | 42 | 21 | 30 | 50
+Em qual destes esportes um ippon encerra a luta? | Judô | Boxe | Capoeira | Esgrima
+Qual seleção fez 7 a 1 no Brasil em 2014? | Alemanha | Holanda | Argentina | França
+Qual brasileira foi eleita seis vezes a melhor jogadora de futebol do mundo? | Marta | Formiga | Cristiane | Sissi
+Rebeca Andrade é campeã olímpica em qual esporte? | Ginástica artística | Judô | Natação | Skate
+Qual é o apelido da skatista Rayssa Leal? | Fadinha | Sereia | Foguetinho | Bailarina
+Com quantas peças cada jogador começa uma partida de xadrez? | 16 | 12 | 8 | 20
+Quantos jogadores de cada time ficam em quadra no basquete tradicional? | 5 | 6 | 7 | 4
+Em qual destes esportes se faz um strike? | Boliche | Golfe | Tênis | Sinuca
+Em qual cidade fica o estádio Beira-Rio? | Porto Alegre | Rio de Janeiro | Recife | Curitiba
+Em qual clube brasileiro Pelé fez história? | Santos | Palmeiras | Botafogo | Flamengo
+Como se chama o gol marcado direto da cobrança de escanteio? | Gol olímpico | Gol de placa | Gol de letra | Gol de bicicleta | O nome vem de um gol da Argentina no Uruguai, então campeão olímpico.
+Qual seleção venceu o Brasil no Maracanã e ficou com a Copa de 1950? | Uruguai | Argentina | Itália | Alemanha | O jogo ficou conhecido como Maracanaço.
+Qual destas brincadeiras já foi esporte olímpico? | Cabo de guerra | Queimada | Esconde-esconde | Amarelinha | Foi disputado de 1900 a 1920.
+No vôlei, com qual parte do corpo é permitido tocar a bola? | Qualquer parte | Só mãos e braços | Só da cintura para cima | Só as mãos | Até com o pé vale, desde os anos 1990.
+Para que servem as covinhas da bola de golfe? | Para ela voar mais longe | Para ela boiar na água | Para ela não sujar | Só para enfeitar | Elas diminuem a resistência do ar.
+A medalha de ouro das Olimpíadas de hoje é feita principalmente de quê? | Prata | Ouro | Bronze | Alumínio | Ela é de prata, com banho de ouro.
+Quem brilhou na Copa de 1962 depois que Pelé se machucou? | Garrincha | Zico | Tostão | Romário
+Em qual país foi disputada a primeira Copa do Mundo? | Uruguai | Brasil | Itália | França | Foi em 1930, e o Uruguai foi campeão.
+No futebol americano, quantos pontos vale um touchdown? | 6 | 3 | 5 | 10
+Além de Ayrton Senna, qual brasileiro foi três vezes campeão da Fórmula 1? | Nelson Piquet | Emerson Fittipaldi | Rubens Barrichello | Felipe Massa
+A Copa Davis é um torneio de qual esporte? | Tênis | Golfe | Vela | Hipismo
+Qual cidade sediou as primeiras Olimpíadas da era moderna? | Atenas | Paris | Londres | Roma | Foi em 1896.
+
+# Brasil e Mundo
+Qual é o menor estado do Brasil em território? | Sergipe | Alagoas | Espírito Santo | Rio de Janeiro
+Qual é a capital da Austrália? | Camberra | Sydney | Melbourne | Perth
+Qual é o maior país do mundo em território? | Rússia | Canadá | China | Estados Unidos
+Fernando de Noronha pertence a qual estado? | Pernambuco | Rio Grande do Norte | Ceará | Bahia
+Em qual país fica a torre inclinada de Pisa? | Itália | França | Espanha | Grécia
+Qual rio separa Sergipe de Alagoas? | São Francisco | Parnaíba | Tocantins | Doce
+Quem pintou a Mona Lisa? | Leonardo da Vinci | Michelangelo | Van Gogh | Pablo Picasso
+Qual é a moeda do Japão? | Iene | Yuan | Won | Rupia
+Machu Picchu fica em qual país? | Peru | Bolívia | Chile | México
+Em que ano o homem pisou na Lua pela primeira vez? | 1969 | 1959 | 1975 | 1982
+Qual cidade italiana é famosa pelas gôndolas? | Veneza | Roma | Milão | Nápoles
+Qual é a capital do Canadá? | Ottawa | Toronto | Vancouver | Montreal
+Quem assinou a Lei Áurea? | Princesa Isabel | Dom Pedro I | Dona Leopoldina | Carlota Joaquina
+Qual é o maior oceano do mundo? | Pacífico | Atlântico | Índico | Ártico
+Jericoacoara fica em qual estado? | Ceará | Piauí | Maranhão | Rio Grande do Norte
+O muro que caiu em 1989 dividia qual cidade? | Berlim | Moscou | Viena | Varsóvia
+Além do Distrito Federal, quantos estados tem o Brasil? | 26 | 25 | 27 | 24
+Qual é a língua oficial do Egito? | Árabe | Egípcio | Francês | Inglês
+Qual é a capital da Turquia? | Ancara | Istambul | Esmirna | Antália
+Quais países da América do Sul não fazem fronteira com o Brasil? | Chile e Equador | Chile e Peru | Equador e Colômbia | Bolívia e Chile
+Qual é o menor país do mundo? | Vaticano | Mônaco | San Marino | Malta | Tem menos de meio quilômetro quadrado.
+Qual país deu a Estátua da Liberdade de presente aos Estados Unidos? | França | Inglaterra | Itália | Espanha
+Em qual continente fica o deserto do Saara? | África | Ásia | Oceania | América
+Tirando Canadá e México, qual destes países fica mais perto dos Estados Unidos? | Rússia | Cuba | Japão | Islândia | Duas ilhas no estreito de Bering ficam a cerca de 4 km uma da outra.
+Em qual destes países os carros andam pelo lado esquerdo da rua? | Japão | Estados Unidos | França | Argentina
+Qual é a capital da Nova Zelândia? | Wellington | Auckland | Christchurch | Hobart
+Qual é o ponto mais alto do Brasil? | Pico da Neblina | Pico da Bandeira | Pedra da Mina | Dedo de Deus | Fica no Amazonas e tem quase 3 mil metros.
+Qual é o maior país da África em território? | Argélia | Egito | África do Sul | Nigéria
+Antes de ser do Brasil, o Acre pertencia oficialmente a qual país? | Bolívia | Colômbia | Venezuela | Paraguai | O acordo foi o Tratado de Petrópolis, em 1903.
+Em qual cidade fica a igreja da Sagrada Família, de Gaudí? | Barcelona | Madri | Sevilha | Lisboa
+
+# Comida e Bebida
+Qual é o ingrediente principal do guacamole? | Abacate | Pepino | Ervilha | Limão
+A massa do acarajé é feita com qual feijão? | Fradinho | Preto | Carioca | Branco
+A paella é um prato típico de qual país? | Espanha | Itália | Portugal | Grécia
+Qual é a bebida alcoólica do mojito? | Rum | Vodca | Gim | Tequila
+A tequila é feita de qual planta? | Agave | Cana-de-açúcar | Milho | Cevada
+O tofu é feito de quê? | Soja | Arroz | Leite de cabra | Trigo
+A goma da tapioca vem de qual alimento? | Mandioca | Milho | Batata-doce | Arroz
+Qual queijo cremoso vai no tiramisù? | Mascarpone | Muçarela | Parmesão | Gorgonzola
+O homus é uma pasta feita de quê? | Grão-de-bico | Lentilha | Ervilha | Berinjela
+Qual é considerado o tempero mais caro do mundo? | Açafrão verdadeiro | Canela | Cominho | Páprica
+O chimichurri é um molho típico de qual país? | Argentina | México | Tailândia | Espanha
+A sobremesa Romeu e Julieta junta queijo com quê? | Goiabada | Doce de leite | Bananada | Cocada
+A famosa muçarela da Campânia, na Itália, com origem protegida, usa leite de qual animal? | Búfala | Cabra | Ovelha | Camela
+Qual ingrediente dá a cor e o sabor marcantes à moqueca baiana? | Azeite de dendê | Manteiga de garrafa | Banha de porco | Óleo de soja
+Qual escala mede a ardência das pimentas? | Scoville | Richter | Celsius | Beaufort
+O ceviche é um símbolo da culinária de qual país? | Peru | Argentina | Uruguai | Paraguai
+O açaí é típico de qual região do Brasil? | Norte | Sul | Sudeste | Centro-Oeste
+O kimchi é um acompanhamento típico de qual país? | Coreia do Sul | Japão | Tailândia | Vietnã
+Para a botânica, o tomate é o quê? | Um fruto | Uma raiz | Uma folha | Um caule | Ele nasce da flor e guarda sementes.
+O que o chocolate branco leva do cacau? | Só a manteiga | Só o pó | Só a casca | Nada
+O amendoim é parente de qual destes alimentos? | Feijão | Castanha-do-pará | Batata | Milho | Os dois são leguminosas.
+Em xícaras do mesmo tamanho, qual bebida costuma ter mais cafeína? | Café coado | Chá verde | Chocolate quente | Café descafeinado | Até o descafeinado costuma ter um pouquinho.
+Em qual país foi inventado o brigadeiro? | Brasil | Portugal | Bélgica | França | Ele ficou famoso nos anos 1940.
+Qual era a profissão do criador da Coca-Cola? | Farmacêutico | Cozinheiro | Dentista | Fazendeiro | John Pemberton criou a bebida em 1886.
+Como nasce o abacaxi? | Em uma planta perto do chão | Em uma árvore alta | Em uma trepadeira | Debaixo da terra
+O saquê é feito de quê? | Arroz | Cevada | Batata | Uva
+Qual erva é a base do molho pesto genovês? | Manjericão | Salsinha | Hortelã | Alecrim
+O barreado é um prato típico de qual estado? | Paraná | Santa Catarina | Minas Gerais | Goiás
+Qual folha do tacacá deixa a boca dormente? | Jambu | Taioba | Couve | Vinagreira
+Qual destes vinhos é fortificado, ou seja, leva aguardente? | Vinho do Porto | Champanhe | Chianti | Vinho verde
+
+# Desenhos e Infância
+Em Os Simpsons, qual é a cerveja favorita do Homer? | Duff | Moe | Buzz | Krusty
+Qual instrumento a Lisa Simpson toca na abertura do desenho? | Saxofone | Violino | Piano | Trompete
+De que cor é o Sansão, o coelhinho da Mônica? | Azul | Rosa | Branco | Amarelo
+Quem, na Turma da Mônica, foge de banho? | Cascão | Cebolinha | Chico Bento | Franjinha
+No seriado, o Chaves diz morar em qual casa da vila? | Número 8 | Número 14 | Número 71 | Número 72
+Qual é o sanduíche preferido do Chaves? | De presunto | De queijo | De mortadela | De ovo
+Em qual restaurante o Bob Esponja trabalha? | Siri Cascudo | Balde de Lixo | Pérola Negra | Concha Dourada
+Qual é o nome da van da turma do Scooby-Doo? | Máquina de Mistério | Furgão Fantasma | Carro do Medo | Caça-Fantasmas
+Qual é o nome da boneca falante do Sítio do Picapau Amarelo? | Emília | Narizinho | Cuca | Anastácia
+Qual é o nome da princesa que se casa com o Shrek? | Fiona | Aurora | Bela | Jasmine
+Em O Rei Leão, como se chama o pai do Simba? | Mufasa | Scar | Timão | Rafiki
+Quem aparece com enigmas para guiar as crianças em Caverna do Dragão? | Mestre dos Magos | Vingador | Gandalf | Merlin
+O Nemo é qual tipo de peixe? | Peixe-palhaço | Baiacu | Cavalo-marinho | Cirurgião-patela
+No Castelo Rá-Tim-Bum, quantos anos o Nino tem? | 300 | 100 | 50 | 1.000
+Quem é o vilão que persegue os Smurfs? | Gargamel | Dick Vigarista | Esqueleto | Mumm-Ra
+Qual dos sete anões da Branca de Neve não fala? | Dunga | Zangado | Soneca | Atchim
+Qual alimento deixa o Popeye forte? | Espinafre | Brócolis | Cenoura | Feijão
+Qual é o nome do cachorro de estimação do Mickey? | Pluto | Pateta | Snoopy | Banzé
+Quando fala, o Cebolinha troca o R por qual letra? | L | N | S | V
+Quantos dedos têm em cada mão quase todos os personagens de Os Simpsons? | 4 | 3 | 5 | 6 | Uma exceção famosa é Deus, que aparece com cinco.
+Em qual país foi criado o desenho do Pica-Pau? | Estados Unidos | Brasil | Canadá | Japão | O criador é Walter Lantz.
+O Seu Madruga vive devendo quantos meses de aluguel? | 14 | 12 | 10 | 20 | E o Seu Barriga vive atrás dele para cobrar.
+Quem é o mais velho dos irmãos Simpson? | Bart | Lisa | Maggie | Milhouse | Ele tem 10 anos, e a Lisa tem 8. O Milhouse é só amigo.
+Em Peter Pan, qual animal comeu a mão do Capitão Gancho? | Crocodilo | Tubarão | Polvo | Leão
+O Zé Carioca é qual ave? | Papagaio | Tucano | Arara | Galo
+Como se chama a cidade dos Simpsons? | Springfield | South Park | Quahog | Bedrock | Bedrock é a cidade dos Flintstones.
+Como se chama o gato do Gargamel, em Os Smurfs? | Cruel | Frajola | Manda-Chuva | Batatinha
+Em Caverna do Dragão, qual é a arma mágica do Eric? | Escudo | Arco | Tacape | Bastão
+Qual é o nome da cidade do Bob Esponja? | Fenda do Biquíni | Baía dos Corais | Atlântida | Recife Azul
+Onde o Fred Flintstone trabalha? | Em uma pedreira | Em um boliche | Em um posto | Em um açougue
+
+# Animes
+Quantas Esferas do Dragão é preciso reunir em Dragon Ball? | 7 | 5 | 9 | 12
+O Pikachu é um Pokémon de que tipo? | Elétrico | Fogo | Água | Planta
+Qual é o golpe mais famoso do Goku? | Kamehameha | Rasengan | Meteoro de Pégaso | Chidori
+Qual é o grande sonho do Naruto? | Virar Hokage | Virar Rei dos Piratas | Virar Mestre Pokémon | Virar Super Saiyajin
+Qual criatura foi selada dentro do Naruto quando ele nasceu? | Raposa de Nove Caudas | Dragão Branco | Lobo de Três Cabeças | Serpente Gigante
+Em qual planeta o Goku nasceu? | Vegeta | Terra | Namekusei | Marte
+De que cor fica o cabelo do Goku na primeira vez em que vira Super Saiyajin? | Dourado | Azul | Vermelho | Branco
+Em One Piece, o corpo do Luffy estica como se fosse feito de quê? | Borracha | Chiclete | Elástico de aço | Gelatina
+Em Death Note, o que é preciso escrever no caderno para matar alguém? | O nome da pessoa | O endereço da pessoa | A data de nascimento | O número do telefone
+Em Os Cavaleiros do Zodíaco, o Seiya é cavaleiro de qual constelação? | Pégaso | Dragão | Cisne | Fênix
+Qual deusa os Cavaleiros do Zodíaco protegem? | Atena | Afrodite | Hera | Ártemis
+Quem é o treinador do Pikachu no anime Pokémon? | Ash | Brock | Gary | James
+Qual Pokémon falante acompanha a Jessie e o James, da Equipe Rocket? | Meowth | Psyduck | Togepi | Snorlax
+Em Sailor Moon, a conselheira Luna é qual animal? | Gata | Coelha | Coruja | Raposa
+Em Attack on Titan, o que protege as pessoas dos titãs? | Muralhas gigantes | Um campo de força | Um rio de lava | Uma cúpula de vidro
+Em Demon Slayer, a irmã do Tanjiro é transformada em quê? | Demônio | Fantasma | Robô | Sereia
+Em Yu-Gi-Oh!, os duelos são disputados com quê? | Cartas | Piões | Espadas | Tabuleiro de xadrez
+Qual estúdio criou A Viagem de Chihiro? | Ghibli | Pixar | Disney | DreamWorks
+Em Dragon Ball, os nomes dos saiyajins são inspirados em quê? | Verduras e legumes | Planetas | Marcas de carro | Instrumentos musicais | Vegeta vem de "vegetable", e Kakaroto, de "carrot" (cenoura).
+Quem criou Dragon Ball? | Akira Toriyama | Masashi Kishimoto | Eiichiro Oda | Hayao Miyazaki | Kishimoto criou Naruto, e Oda criou One Piece.
+Em One Piece, o que acontece com o Luffy quando ele cai no mar? | Perde as forças e afunda | Vira peixe | Nada mais rápido | Fica gigante | É o preço de comer uma Fruta do Diabo.
+No primeiro episódio de Pokémon, como o Pikachu trata o Ash no começo? | Dá choques nele | Pula no colo dele | Canta para ele | Traz comida para ele | A amizade só veio depois.
+Em Naruto, quem é o irmão mais velho do Sasuke? | Itachi | Kakashi | Gaara | Madara
+Em qual sentido se lê um mangá japonês? | Da direita para a esquerda | Da esquerda para a direita | De baixo para cima | Do fim para o meio | Para nós, parece que começa pelo fim.
+Em Death Note, o Ryuk é viciado em qual fruta? | Maçã | Banana | Uva | Melancia
+Em Fullmetal Alchemist, quem os irmãos Elric tentaram trazer de volta à vida? | A mãe | O pai | O cachorro | O professor
+Em One Piece, quem luta com três espadas ao mesmo tempo? | Zoro | Sanji | Usopp | Nami
+O filme Akira se passa em qual cidade futurista? | Neo-Tóquio | Konoha | Tóquio-3 | Nova Osaka | Tóquio-3 é a cidade de Evangelion.
+Em Bleach, o Ichigo ganha poderes de quê? | Ceifador de almas | Alquimista | Caçador de dragões | Vampiro
+Em Dragon Ball Z, quem derrota o Cell? | Gohan | Goku | Vegeta | Trunks
+
+# Sabedoria Popular
+Complete: "Água mole em pedra dura, tanto bate até que..." | fura | quebra | cansa | seca
+Complete: "Quem não tem cão caça com..." | gato | faca | espingarda | o vizinho
+Complete: "Deus ajuda quem..." | cedo madruga | muito trabalha | nunca reclama | dorme tarde
+Complete: "De grão em grão, a galinha..." | enche o papo | bota um ovo | fica gorda | cruza a rua
+Complete: "Em casa de ferreiro, o espeto é de..." | pau | ferro | prata | churrasco
+Complete: "A cavalo dado não se olham..." | os dentes | as patas | as orelhas | os defeitos
+Complete: "Macaco velho não mete a mão em..." | cumbuca | bananeira | briga | bolso alheio
+Complete: "Camarão que dorme..." | a onda leva | vira moqueca | perde a festa | acorda cedo
+Complete: "Mais vale um pássaro na mão do que..." | dois voando | três no ninho | um na gaiola | dez cantando
+O que quer dizer "engolir sapo"? | Aguentar desaforo calado | Comer depressa demais | Contar uma mentira | Ficar com dor de garganta
+O que quer dizer "pagar o pato"? | Levar a culpa pelos outros | Gastar demais no jantar | Perder uma aposta | Dar esmola
+Qual personagem do folclore tem os pés virados para trás? | Curupira | Saci | Boitatá | Lobisomem
+De que cor é o gorro do Saci? | Vermelho | Verde | Amarelo | Azul
+Na lenda amazônica, qual animal vira um homem galante nas festas? | Boto | Jacaré | Onça | Tucano
+O Boitatá é uma cobra feita de quê? | Fogo | Água | Ouro | Pedra
+Segundo a superstição, quebrar um espelho dá quantos anos de azar? | 7 | 3 | 10 | 13
+Qual santo tem fama de casamenteiro? | Santo Antônio | São João | São Pedro | São Jorge
+Para a visita ir embora, a superstição manda pôr o que atrás da porta? | Uma vassoura | Um chinelo | Um copo d'água | Uma ferradura
+Na lenda, por onde a Mula sem Cabeça solta fogo? | Pelo pescoço | Pelos cascos | Pelo rabo | Pela barriga
+Complete: "A pressa é inimiga da..." | perfeição | preguiça | paciência | razão
+Na história do Bumba Meu Boi, o que acontece com o boi? | Morre e ressuscita | Foge para o mar | Vira gente | Ganha uma corrida | Tudo começa porque Catirina deseja comer a língua dele.
+O que quer dizer "dar com os burros n'água"? | Se dar mal | Ter muita sorte | Tomar banho de rio | Viajar para longe
+Em qual mês o Brasil comemora o Dia do Folclore? | Agosto | Junho | Outubro | Março | É no dia 22.
+Na lenda, como a Iara atrai os pescadores? | Com o canto | Com cheiro de comida | Com moedas de ouro | Com uma rede
+O que quer dizer "segurar vela"? | Sobrar ao lado de um casal | Rezar por um casal | Ter medo do escuro | Fazer aniversário
+Complete: "À noite, todos os gatos são..." | pardos | pretos | valentes | ligeiros
+Complete: "Por fora, bela viola; por dentro..." | pão bolorento | corda quebrada | madeira podre | só poeira
+Complete: "Águas passadas não movem..." | moinhos | montanhas | barcos | pedras
+Complete: "Em terra de cego, quem tem um olho é..." | rei | guia | sábio | doutor
+Complete: "Quem pariu Mateus que o..." | embale | batize | eduque | sustente
+Complete: "Quando a esmola é demais, o santo..." | desconfia | agradece | aceita | faz milagre
+Complete: "Quem semeia vento colhe..." | tempestade | poeira | saudade | chuva
+Complete: "Quem conta um conto..." | aumenta um ponto | esconde um tanto | perde o ponto | ganha um canto
+Complete: "O pior cego é aquele que..." | não quer ver | finge que vê | não tem guia | anda sozinho
+Complete: "Santo de casa não faz..." | milagre | promessa | barulho | procissão
+O que quer dizer "fazer boca de siri"? | Guardar segredo | Fazer careta | Comer demais | Falar mal dos outros
+O que quer dizer "comprar gato por lebre"? | Ser enganado | Pagar barato | Adotar um bicho | Pechinchar
+O que quer dizer "chorar as pitangas"? | Ficar se lamentando | Chorar de rir | Perder dinheiro | Colher frutas
+Onde fica o lugar "onde Judas perdeu as botas"? | Muito longe | Dentro da igreja | Embaixo da cama | No meio da feira
+O que quer dizer "ficar a ver navios"? | Ficar sem o que esperava | Passar férias na praia | Sonhar acordado | Viajar de graça
+O que quer dizer "tirar o cavalinho da chuva"? | Desistir de uma ideia | Cuidar bem dos bichos | Chegar atrasado | Fugir da briga
+O que é um "amigo da onça"? | Um falso amigo | Um caçador | Um amigo valente | Um amigo de infância | A expressão batizou um personagem famoso da revista O Cruzeiro.
+Na lenda da vitória-régia, a índia Naiá era apaixonada por quem? | Pela Lua | Pelo Sol | Por um pescador | Pelo Boto | Ela se jogou no rio atrás do reflexo da Lua.
+Na tradição do Sul, para que se pede ajuda ao Negrinho do Pastoreio? | Achar algo perdido | Arranjar casamento | Fazer chover | Curar doença
+Quais bois disputam o Festival de Parintins, no Amazonas? | Garantido e Caprichoso | Estrela e Mimoso | Valente e Brilhante | Malhado e Bandido
+Na versão mais contada da lenda, qual filho homem vira lobisomem? | O sétimo | O primeiro | O terceiro | O décimo
+Quem escreveu o Dicionário do Folclore Brasileiro? | Câmara Cascudo | Monteiro Lobato | Ariano Suassuna | Jorge Amado
+Qual técnica é tradicional nas capas dos folhetos de cordel? | Xilogravura | Aquarela | Mosaico | Bordado | O desenho é entalhado na madeira, como um carimbo.
+O frevo nasceu em qual estado? | Pernambuco | Bahia | Maranhão | Paraíba
+Na cantiga de ninar, a Cuca vem pegar a criança que não faz o quê? | Não dorme | Não come | Não toma banho | Não estuda
+
+# Conhecimentos Gerais
+Quem criou o Facebook quando estudava em Harvard? | Mark Zuckerberg | Bill Gates | Steve Jobs | Elon Musk | Foi em 2004, com alguns colegas.
+Qual empresa é dona do YouTube? | Google | Microsoft | Amazon | Meta | A compra foi em 2006.
+Qual era o nome antigo da rede social X? | Twitter | Snapchat | Orkut | MSN
+O nome do Orkut veio de onde? | Do engenheiro que o criou | De uma cidade turca | De um deus grego | De um cachorro | Ele se chama Orkut Büyükkökten.
+Em que ano foi lançado o primeiro iPhone? | 2007 | 2001 | 2004 | 2012
+No Windows, qual atalho desfaz a última ação? | Ctrl + Z | Ctrl + X | Ctrl + V | Ctrl + P
+Qual empresa criou o ChatGPT? | OpenAI | Google | Apple | Samsung
+Qual destes é um sistema operacional? | Linux | Excel | Photoshop | Google Chrome
+O que significa o "www" dos endereços de sites? | World Wide Web | World Web Wireless | Web World Window | Wide Web Work
+Um byte tem quantos bits? | 8 | 2 | 10 | 100
+Qual é o plural de "cidadão"? | Cidadãos | Cidadões | Cidadães | Cidadans
+Qual destas palavras está escrita do jeito certo? | Exceção | Excessão | Esceção | Exeção
+Qual é o coletivo de camelos? | Cáfila | Alcateia | Cardume | Enxame
+Qual destas palavras é proparoxítona? | Lâmpada | Café | Caderno | Janela | A sílaba forte é a antepenúltima, e todas levam acento.
+Qual destas frases está correta? | Faz dez anos que cheguei | Fazem dez anos que cheguei | Fazem dez ano que cheguei | Faz dez ano que cheguei | Quando indica tempo, o verbo fazer fica no singular.
+O que quer dizer a palavra "efêmero"? | Que dura pouco | Que dura para sempre | Que faz barulho | Que dá medo
+Quem escreveu Dom Casmurro? | Machado de Assis | José de Alencar | Jorge Amado | Monteiro Lobato | E até hoje se discute se Capitu traiu ou não.
+Quantos lados tem um hexágono? | 6 | 5 | 7 | 8
+Quantos segundos tem uma hora? | 3.600 | 360 | 1.600 | 6.000
+Nos algarismos romanos, quanto vale o L? | 50 | 10 | 100 | 500
+O ano 2000 faz parte de qual século? | XX | XXI | XIX | XVIII | O século XXI só começou em 2001.
+Em qual cidade Santos Dumont voou com o 14-Bis? | Paris | Rio de Janeiro | Nova York | Londres | Foi em 1906.
+Qual língua tem mais falantes nativos no mundo? | Mandarim | Inglês | Espanhol | Português
+Quantas casas tem um tabuleiro de xadrez? | 64 | 32 | 48 | 100
+Na pintura tradicional, quais são as cores primárias? | Azul, amarelo e vermelho | Verde, laranja e roxo | Preto, branco e cinza | Verde, amarelo e azul
+Qual empresa foi fundada por Bill Gates e Paul Allen? | Microsoft | Apple | IBM | Intel
+Quem escreveu Grande Sertão: Veredas? | Guimarães Rosa | Graciliano Ramos | Euclides da Cunha | Rachel de Queiroz
+Em que ano começou a Primeira Guerra Mundial? | 1914 | 1939 | 1918 | 1905
+Na gramática, qual é o contrário de "mal", com L? | Bem | Bom | Mau | Ótimo | Mal é o contrário de bem. Mau, com U, é o contrário de bom.
+Quanto dá a soma dos ângulos internos de um triângulo? | 180 graus | 90 graus | 270 graus | 360 graus

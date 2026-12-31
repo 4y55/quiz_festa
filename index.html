@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz da Confraternização</title>
+<meta name="claude:search" content="Jogo de perguntas para festa, em português: escolhe-se uma categoria colorida, a pergunta aparece e as alternativas são reveladas uma a uma. A resposta errada é eliminada até alguém acertar. Tem cronômetro e não repete perguntas. Quiz, trivia, perguntas e respostas.">
+<style>
+:root{--tinta:#1b1433;--papel:#fff;--u:min(1vw,1.78vh)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{background:var(--tinta);color:var(--papel);font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-weight:700;overflow:hidden;user-select:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-align:left}
+button:focus-visible{outline:calc(var(--u)*.35) solid #fff;outline-offset:calc(var(--u)*.3)}
+main{height:100vh;padding:calc(var(--u)*3) calc(var(--u)*4);display:flex;flex-direction:column;gap:calc(var(--u)*2.4)}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u)*2)}
+h1{font-size:calc(var(--u)*4.6);line-height:1.05}
+.acao{font-size:calc(var(--u)*1.7);padding:calc(var(--u)*.9) calc(var(--u)*1.8);border-radius:calc(var(--u)*.8);border:calc(var(--u)*.18) solid currentColor}
+.acao:hover{background:#ffffff26}
+/* categorias */
+#grade{flex:1;min-height:0;display:grid;grid-template-columns:repeat(var(--colunas),minmax(0,1fr));grid-template-rows:repeat(var(--linhas),minmax(0,1fr));gap:calc(var(--u)*1.6)}
+.cat{background:var(--cor);color:var(--tinta);border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*2);display:flex;flex-direction:column;justify-content:space-between;transition:transform .15s}
+.cat:hover:not(:disabled){transform:translateY(calc(var(--u)*-.6))}
+.cat svg{width:calc(var(--u)*7);height:calc(var(--u)*7)}
+svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cat strong{display:block;font-size:calc(var(--u)*3);line-height:1.08}
+.cat span{display:block;font-size:calc(var(--u)*1.7);margin-top:calc(var(--u)*.6)}
+.cat:disabled{background:#372e55;color:#a79fc4;cursor:default}
+.media .cat strong{font-size:calc(var(--u)*2.4)}
+.compacta .cat{padding:calc(var(--u)*1.3)}
+.compacta .cat svg{width:calc(var(--u)*3.6);height:calc(var(--u)*3.6)}
+.compacta .cat strong{font-size:calc(var(--u)*2.2)}
+.compacta .cat span{font-size:calc(var(--u)*1.4);margin-top:calc(var(--u)*.3)}
+/* pergunta */
+#pergunta{background:var(--cor);color:var(--tinta)}
+#pergunta .nome{display:flex;align-items:center;gap:calc(var(--u)*1.2);font-size:calc(var(--u)*2.8)}
+#pergunta .nome svg{width:calc(var(--u)*4);height:calc(var(--u)*4)}
+#texto{flex:1;min-height:0;display:flex;align-items:center;font-size:calc(var(--u)*5);line-height:1.14;text-wrap:balance}
+#texto.longo{font-size:calc(var(--u)*4.1)}
+#opcoes{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.5)}
+.op{min-height:calc(var(--u)*9.5);background:var(--tinta);color:#fff;border-radius:calc(var(--u)*1.2);padding:calc(var(--u)*1.2) calc(var(--u)*2);display:flex;align-items:center;gap:calc(var(--u)*1.8);font-size:calc(var(--u)*3);line-height:1.1;transition:opacity .2s,background .2s}
+.op b{color:var(--cor);font-size:calc(var(--u)*4);min-width:calc(var(--u)*3)}
+.op:hover:not(:disabled){background:#33285c}
+.op:disabled{cursor:default}
+.op.errada{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 calc(var(--u)*.2) var(--tinta);opacity:.42;text-decoration:line-through;animation:treme .3s}
+.op.errada b{color:inherit}
+.op.certa{background:#fff;color:#0a6b3a;animation:cresce .35s}
+.op.certa b{color:#0a6b3a}
+.op.neutra{opacity:.25}
+#rodape{min-height:calc(var(--u)*6);display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*3);font-size:calc(var(--u)*2.3);line-height:1.2}
+#proxima{background:var(--tinta);color:#fff;font-size:calc(var(--u)*2.3);padding:calc(var(--u)*1.4) calc(var(--u)*2.6);border-radius:calc(var(--u)*1);white-space:nowrap;margin-left:auto}
+#proxima:hover{background:#33285c}
+#proxima.discreto,#revelar{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 calc(var(--u)*.18) var(--tinta);font-size:calc(var(--u)*1.8)}
+#proxima.discreto:hover,#revelar:hover{background:#1b143322}
+#revelar{padding:calc(var(--u)*1.4) calc(var(--u)*2.2);border-radius:calc(var(--u)*1)}
+kbd{font:inherit;font-size:calc(var(--u)*1.3);border:calc(var(--u)*.13) solid currentColor;border-radius:calc(var(--u)*.4);padding:calc(var(--u)*.1) calc(var(--u)*.6);margin-left:calc(var(--u)*.6);opacity:.75}
+#comentario:empty{display:none}
+.op.oculta{visibility:hidden}
+.op.nova{animation:surge .3s}
+#relogio{display:flex;align-items:center;gap:calc(var(--u)*.7);height:calc(var(--u)*6.4);padding:0 calc(var(--u)*1.4);border-radius:calc(var(--u)*1);font-size:calc(var(--u)*2.2);font-variant-numeric:tabular-nums}
+#relogio svg{width:calc(var(--u)*3);height:calc(var(--u)*3)}
+#relogio:hover{background:#1b143322}
+#relogio.correndo,#relogio.fim{background:var(--tinta);color:#fff;font-size:calc(var(--u)*5)}
+#relogio.correndo svg,#relogio.fim svg{width:calc(var(--u)*4);height:calc(var(--u)*4)}
+#relogio.alerta,#relogio.fim{background:#c81e3a}
+#relogio.fim{font-size:calc(var(--u)*3.6)}
+@keyframes surge{from{opacity:0;transform:translateY(20%)}}
+@keyframes treme{25%{transform:translateX(-1%)}75%{transform:translateX(1%)}}
+@keyframes cresce{50%{transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* respondidas */
+dialog{margin:auto;border:0;border-radius:calc(var(--u)*1.4);padding:calc(var(--u)*3);width:calc(var(--u)*62);background:#fff;color:var(--tinta);font-size:calc(var(--u)*1.9)}
+dialog::backdrop{background:#0d0920cc}
+dialog h2{font-size:calc(var(--u)*3);margin-bottom:calc(var(--u)*1.4)}
+#lista:focus{outline:none}
+#lista{list-style:none;max-height:50vh;overflow:auto}
+dialog li{display:flex;justify-content:space-between;align-items:center;padding:calc(var(--u)*.25) 0;border-bottom:1px solid #1b143326}
+dialog .acao{font-size:calc(var(--u)*1.5);padding:calc(var(--u)*.5) calc(var(--u)*1.2)}
+#lista .acao{padding:calc(var(--u)*.25) calc(var(--u)*1.1)}
+dialog .acao:hover{background:#1b143314}
+dialog .acao:disabled{opacity:.3;cursor:default}
+dialog .confirma{background:#c81e3a!important;color:#fff;border-color:#c81e3a}
+#ajusteTempo{display:flex;justify-content:space-between;align-items:center;margin-top:calc(var(--u)*1.4)}
+#tempo{font:inherit;width:calc(var(--u)*9);padding:calc(var(--u)*.4) calc(var(--u)*.8);border:calc(var(--u)*.18) solid var(--tinta);border-radius:calc(var(--u)*.6)}
+dialog footer{display:flex;justify-content:space-between;margin-top:calc(var(--u)*2)}
+/* celular em pé */
+@media (orientation:portrait){
+:root{--u:min(2.4vw,1.5vh)}
+main{height:100dvh;padding:calc(var(--u)*2);gap:calc(var(--u)*1.6)}
+h1{font-size:calc(var(--u)*3.4)}
+#grade{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:minmax(min-content,1fr);gap:calc(var(--u)*1.1);overflow-y:auto}
+#grade .cat{flex-direction:row;justify-content:flex-start;align-items:center;gap:calc(var(--u)*1.1);padding:calc(var(--u)*1.1)}
+#grade .cat svg{width:calc(var(--u)*3.8);height:calc(var(--u)*3.8);flex:none}
+#grade .cat strong{font-size:calc(var(--u)*2)}
+#grade .cat span{font-size:calc(var(--u)*1.5);margin-top:calc(var(--u)*.3)}
+#pergunta .nome{font-size:calc(var(--u)*2.2)}
+#texto{font-size:calc(var(--u)*3.8)}
+#texto.longo{font-size:calc(var(--u)*3.2)}
+#opcoes{grid-template-columns:1fr;gap:calc(var(--u)*1)}
+.op{min-height:calc(var(--u)*6);font-size:calc(var(--u)*2.3)}
+.op b{font-size:calc(var(--u)*3)}
+#rodape{flex-wrap:wrap;gap:calc(var(--u)*1.2);font-size:calc(var(--u)*2);min-height:calc(var(--u)*11)}
+#comentario{flex-basis:100%}
+#relogio.correndo,#relogio.fim{font-size:calc(var(--u)*3.6)}
+dialog{width:94vw;padding:calc(var(--u)*2)}
+#tempo{font-size:16px}
+}
+@media (pointer:coarse){kbd{display:none}}
+</style>
+</head>
+<body>
+<main id="categorias">
+  <div class="topo"><h1>Escolha a categoria</h1><button class="acao" id="abrirBanco">Ajustes</button></div>
+  <div id="grade"></div>
+</main>
+<main id="pergunta" hidden>
+  <div class="topo"><div class="nome" id="nome"></div>
+    <button id="relogio" aria-label="Cronômetro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 1.500M9.500 2.500h5M12 2.500V6"/></svg><span id="segundos"></span><kbd>T</kbd></button></div>
+  <div id="texto"></div>
+  <div id="opcoes"></div>
+  <div id="rodape"><span id="comentario" aria-live="polite"></span><button id="revelar">Mostrar alternativa <kbd>Espaço</kbd></button><button id="proxima">Pular pergunta</button></div>
+</main>
+<dialog id="banco"><h2>Ajustes: perguntas respondidas</h2><ul id="lista"></ul>
+  <label id="ajusteTempo">Tempo do cronômetro, em segundos <input id="tempo" type="number" min="5" max="300" step="5"></label>
+  <footer><button class="acao" id="resetTudo">Resetar tudo</button><button class="acao" id="fechar">Fechar</button></footer></dialog>
+<script src="perguntas/perguntas.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
